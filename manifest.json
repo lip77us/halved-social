@@ -74,6 +74,22 @@
     "2026-11-04-sixes-rules-card": {
       "media/sixes-rules-card-1080x1350.png": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/sixes-rules-card-1080x1350-2026-11-06.png",
       "media/sixes-rules-card-1000x1500.png": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/sixes-rules-card-1000x1500-2026-11-06.png"
+    },
+    "2026-11-11-hot-seat-explainer": {
+      "media/hot-seat-explainer.mp4": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/video/hot-seat-explainer-2026-11-21.mp4",
+      "media/hot-seat-cover.jpg": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/hot-seat-cover-2026-11-21.jpg"
+    },
+    "2026-11-11-hot-seat-rules-card": {
+      "media/hot-seat-rules-card-1080x1350.png": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/hot-seat-rules-card-1080x1350-2026-11-21.png",
+      "media/hot-seat-rules-card-1000x1500.png": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/hot-seat-rules-card-1000x1500-2026-11-21.png"
+    },
+    "2026-11-18-forty-balls-explainer": {
+      "media/forty-balls-explainer.mp4": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/video/forty-balls-explainer-2026-11-21.mp4",
+      "media/forty-balls-cover.jpg": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/forty-balls-cover-2026-11-21.jpg"
+    },
+    "2026-11-18-forty-balls-rules-card": {
+      "media/forty-balls-rules-card-1080x1350.png": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/forty-balls-rules-card-1080x1350-2026-11-21.png",
+      "media/forty-balls-rules-card-1000x1500.png": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/forty-balls-rules-card-1000x1500-2026-11-21.png"
     }
   },
   "batches": [
@@ -96,6 +112,17 @@
       "date": "2026-11-21",
       "pushed_by": "Paul, via Claude",
       "drafts": "none added; the 16 drafts above moved here from golf-app@social-media"
+    },
+    {
+      "date": "2026-12-08",
+      "pushed_by": "Paul, via Claude",
+      "drafts": [
+        "2026-11-11-hot-seat-explainer",
+        "2026-11-11-hot-seat-rules-card",
+        "2026-11-18-forty-balls-explainer",
+        "2026-11-18-forty-balls-rules-card"
+      ],
+      "note": "copied unchanged from golf-app@social-media (manifest-2026-11-21.json); from now on the shipper pushes approved media here itself"
     }
   ],
   "moved": {
