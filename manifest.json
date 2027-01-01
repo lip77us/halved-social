@@ -90,6 +90,10 @@
     "2026-11-18-forty-balls-rules-card": {
       "media/forty-balls-rules-card-1080x1350.png": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/forty-balls-rules-card-1080x1350-2026-11-21.png",
       "media/forty-balls-rules-card-1000x1500.png": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/forty-balls-rules-card-1000x1500-2026-11-21.png"
+    },
+    "2026-12-30-new-year-ball-drop-v2": {
+      "media/new-year-ball-drop-v2-1080x1920.mp4": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/video/new-year-ball-drop-v2-2026-12-31.mp4",
+      "media/new-year-cover-1080x1920.jpg": "https://cdn.jsdelivr.net/gh/lip77us/halved-social@main/image/new-year-cover-2026-12-31.jpg"
     }
   },
   "batches": [
@@ -123,6 +127,14 @@
         "2026-11-18-forty-balls-rules-card"
       ],
       "note": "copied unchanged from golf-app@social-media (manifest-2026-11-21.json); from now on the shipper pushes approved media here itself"
+    },
+    {
+      "date": "2026-12-31",
+      "pushed_by": "Paul, via Claude",
+      "drafts": [
+        "2026-12-30-new-year-ball-drop-v2"
+      ],
+      "note": "uploaded by hand from the Review Board downloads, which add a C2PA Content Credentials block; media is otherwise identical to the board files"
     }
   ],
   "moved": {
